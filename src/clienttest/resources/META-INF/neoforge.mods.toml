@@ -1,0 +1,21 @@
+# Client test harness mod. Only loaded by the clientTest run; it depends on the main
+# mod and drives an unattended in-game test suite (see ClientTestRunner).
+modLoader="javafml"
+loaderVersion="[1,)"
+license="LGPL-3.0-only"
+
+[[mods]]
+modId="desert_drifters_clienttest"
+version="1.0.0"
+displayName="Desert Drifters Client Test"
+description='''Scripted client test harness for Desert Drifters. Does nothing unless the system property desert_drifters.clienttest.results is set.'''
+
+[[mixins]]
+config="desert_drifters_clienttest.mixins.json"
+
+[[dependencies.desert_drifters_clienttest]]
+modId="desert_drifters"
+type="required"
+versionRange="*"
+ordering="AFTER"
+side="CLIENT"

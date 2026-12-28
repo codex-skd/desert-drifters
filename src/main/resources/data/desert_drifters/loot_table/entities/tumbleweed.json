@@ -1,0 +1,49 @@
+{
+  "type": "minecraft:entity",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:tag",
+          "name": "desert_drifters:drop_common",
+          "weight": 17,
+          "expand": true
+        },
+        {
+          "type": "minecraft:tag",
+          "name": "desert_drifters:drop_uncommon",
+          "weight": 7,
+          "expand": true
+        },
+        {
+          "type": "minecraft:tag",
+          "name": "desert_drifters:drop_rare",
+          "weight": 4,
+          "expand": true
+        },
+        {
+          "type": "minecraft:tag",
+          "name": "desert_drifters:drop_epic",
+          "weight": 1,
+          "expand": true
+        },
+        {
+          "type": "minecraft:tag",
+          "name": "minecraft:creeper_drop_music_discs",
+          "weight": 1,
+          "expand": true,
+          "conditions": [
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "attacker",
+              "predicate": {
+                "type": "#minecraft:skeletons"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

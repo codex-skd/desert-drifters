@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#c:is_dry",
+      "required": false
+    },
+    {
+      "id": "#c:is_sandy",
+      "required": false
+    }
+  ]
+}
